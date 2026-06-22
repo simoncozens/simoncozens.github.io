@@ -59,7 +59,7 @@ What this means is that a lot of the interesting work going on in terms of AI fo
 
 *They're already using it.*
 
-This is bad, right? If they can generate production-ready Chinese fonts, then they're coming for Latin type design soon. Well, maybe. But maybe not. Look around you and you fill discover that there *aren't* production-ready Latin font generation models right now, and those which do exist are pretty woeful. Why is this? What *is* going on? Some ideas later.
+This is bad, right? If they can generate production-ready Chinese fonts, then they're coming for Latin type design soon. Well, maybe. But maybe not. Look around you and you will discover that there *aren't* production-ready Latin font generation models right now, and those which do exist are pretty woeful. Why is this? What *is* going on? Some ideas later.
 
 ## The revolution will not be a TypeDrawers thread
 
