@@ -20,7 +20,7 @@ But let's also use it as an opportunity to understand *ourselves* as well. Durin
 
 One feature I've noticed is a very obvious lack of collaboration across disciplines, between ML researchers and type designers. I've *certainly* noticed a lack of collaboration between ML researchers and type engineers - as I look into the code for some of the models, I shudder to read how glyph outlines and rasterizations are being extracted from fonts; it's clear that nobody from type-world has had any input into this at all. But more generally, I can see that there is also a lack at the quality control level; what ML engineers consider a typographic success would be something that a type designer would never dare share in public. I'm not just thinking of [this thread](https://typedrawers.com/discussion/5609/critique-request-for-gothic-gumdrop-100-ai-generated-submission-to-google-fonts), but also stuff like [Neural Axis Variations](https://ndvbd.github.io/NIV/) - a genuinely interesting idea which probably *could* be well implemented, but clearly needed a type designer to review it before publication.
 
-> #![image](niv-1.png)
+> ![image](/images/niv-1.png)
 > This is not "a fully functional variable font".
 
 I don't say this to mock people's work. The whole point is that *you don't know what you don't know*. I have a theory about why this is: when it comes to collaboration with type designers, I think there is an obvious question of perceived need.
@@ -137,8 +137,8 @@ But it turns out you *can't* perfectly apply a Chinese model to Latin glyphs. I 
 
 Well, let's compare an average Chinese glyph with an average Latin glyph, at the kind of scales that ML models see them. (Typically 64x64 pixels, or 128x128 pixels if you're very lucky - 128x128 is four times more pixels than 64x64, making your model four times bigger. Another doubling gets you to 16 times bigger, and your model gets too huge to train.) Here are the letters "瑽" and "e" respectively, zoomed up a little.
 
-#![](simoncozens.github.io/images/ml-scale-latin-1.png)
-#![](simoncozens.github.io/images/ml-scale-chinese.png)
+![a 瑽](https://simoncozens.github.io/images/ml-scale-chinese.png)
+![an e](https://simoncozens.github.io/images/ml-scale-latin-1.png)
 
 Notice that the Chinese glyph is considerably more *dense*. It's close enough to 50% grey - or to put it another way, an equal balance of white and black pixels. In contrast, the Latin glyph has much more white pixels.
 
