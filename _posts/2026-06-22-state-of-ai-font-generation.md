@@ -39,7 +39,7 @@ Except, that's such a *Western* perspective.
 
 ## The other two cultures
 
-One of the main pushbacks from designers about AI tooling for font design is that it has to make sure that it's not just "doing the fun bit". Designers draw letterforms beause they like drawing, and so AI tools which draw letterforms - even decent letterforms - but don't help with the "boring bit" are counterproductive. The boring bits of type design are different for each designer: spacing, kerning, glyphset expansion and language support, designspace expansion. We can disagree about that. But one thing that does seem to be a clear consensus is that drawing the actual shapes is the fun bit, and there's no desire for an AI model which takes that away.
+One of the main pushbacks from designers about AI tooling for font design is that it has to make sure that it's not just "doing the fun bit". Designers draw letterforms because they like drawing, and so AI tools which draw letterforms - even decent letterforms - but don't help with the "boring bit" are counterproductive. The boring bits of type design are different for each designer: spacing, kerning, glyphset expansion and language support, designspace expansion. We can disagree about that. But one thing that does seem to be a clear consensus is that drawing the actual shapes is the fun bit, and there's no desire for an AI model which takes that away.
 
 Except, not all of us have the same objectives. When you have a hundred or even a thousand characters to draw, working out how your design inhabits each of those characters is a fun and interesting puzzle to solve.
 
@@ -106,7 +106,7 @@ These all work on the same two-step principle: train a tokenizer to reduce glyph
 
 ### Diffusion Transformers
 
-This is going to be the new hotness. I should pay more attention to these but life is short and this essay is already too long. The first out of the gate is [UTDesign](https://arxiv.org/abs/2512.20479) (2026, [https://github.com/ZYM-PKU/UTDesign]) code. It's a general model of text creation rather than simply font generation - who needs an actual font if you can directly add text onto your image? There will be more.
+This is going to be the new hotness. I should pay more attention to these but life is short and this essay is already too long. The first out of the gate is [UTDesign](https://arxiv.org/abs/2512.20479) (2026, [code](https://github.com/ZYM-PKU/UTDesign])). It's a general model of text creation rather than simply font generation - who needs an actual font if you can directly add text onto your image? There will be more.
 
 ### What's going on with vectors?
 
