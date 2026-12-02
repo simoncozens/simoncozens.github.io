@@ -27,7 +27,7 @@ This gave me the motivation to a little bit more work on the Nastaliq shaping en
 
 (This is from "Selected Ghazals and Other Poems" by Mir Taqi Mir, in the Murty Classical Library of India.)
 
-And here's what we can do now - compared to what you can do in OpenType. Note particular the improved kerning (tighter cluster in صانع and اوپر), and bari ye dot justification, but particularly the even spacing. And I think I can improve it even more - now that I can tell the font *how* to lay out the glyphs, not just *what* to lay out.
+And here's what we can do now - compared to what you can do in OpenType. Note particular the improved kerning (tighter cluster in صانع and اوپر), and bari ye dot justification, but particularly the even spacing. And now that things are being positioned by logic rather than exhaustive rules, we can change things and it'll *just work* - for example, we can finally have nice chonky dots! And I think I can improve it even more - now that I can tell the font *how* to lay out the glyphs, not just *what* to lay out.
 
 > You can edit the text in the "Current Noto Nastaliq" box below, and it will be shaped in the WASM engine as well; you can also turn off the WASM shaping engine and see the (broken) base font, to satisfy yourself that the shaping is indeed happening in the WASM engine.
 
