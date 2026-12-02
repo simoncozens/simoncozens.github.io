@@ -6,3 +6,8 @@
 #forkme_banner { display: none; }
 p { text-align: justify; }
 #project_title a { color: white; text-decoration: none; }
+
+
+@media screen {
+  .inner { max-width: calc(min(1024px,85vw)); }
+}
