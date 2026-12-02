@@ -1,0 +1,15 @@
+{
+  "name": "harfrust-wasm-demo",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "harfrust_wasm_demo_bg.wasm",
+    "harfrust_wasm_demo.js",
+    "harfrust_wasm_demo.d.ts"
+  ],
+  "main": "harfrust_wasm_demo.js",
+  "types": "harfrust_wasm_demo.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
