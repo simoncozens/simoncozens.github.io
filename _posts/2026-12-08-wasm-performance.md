@@ -255,7 +255,7 @@ for Nastaliq in WASM. So far it's not bad, but it can be improved by
 considering horizontal dot shifts as well as vertical ones. The code I have at
 the moment is much better in terms of layout than the implementation I made
 for our [Gulzar](https://gulzarfont.org) font, but I'd say it's roughly
-comparable in terms of complexity - what it' *trying* to do, regardless of
+comparable in terms of complexity - what it's *trying* to do, regardless of
 what it achieves. So for the purposes of comparing similar-to-similar, if
 not exactly like-to-like, let's see how it compares in terms of shaping speed:
 
@@ -321,8 +321,8 @@ Harfrust is now using a faster WASM engine than Harfbuzz, so it's a little
 more speedy. But while the WASM Nastaliq implementation is a lot more
 *correct* than the OpenType version, it is still admittedly 5-10x slower than
 the OpenType version. My benchmarks suggest that the kerning algorithm is
-roughly 50% of runtime, so optimizing this algorithm could bring the time down
-further.
+roughly 50% of runtime, so optimizing this algorithm may bring the time down
+somewhat.
 
 And for me the most interesting part: a WASM-based Nastaliq font is
 *still twice as fast as Gulzar used to be*, before recent Harfbuzz performance
@@ -377,7 +377,9 @@ Shaping that a thousand times took:
 </tr>
 </table>
 
-I ported the layout algorithm to Rust and compiled it to WASM:
+(Yes, *that specific font* was one of the reasons Harfbuzz got a ton of
+optimizations between version 9 and version 15.) I ported the layout algorithm
+to Rust and compiled it to WASM:
 
 <table>
 <tr>
@@ -420,11 +422,12 @@ new Chart(ctx, {
 </script>
 
 So for the most complex font we have, WASM performance is 8x-12x *faster* than
-OpenType (and over 100x faster than older Harfbuzz versions!). This makes
-sense. The OT rules have to encode what is essentially a state machine
-configuration for laying out Duployan text, written in the machine code of the
-[OpenType CPU](https://simoncozens.github.io/the-fontfeatures-concept/). The
-WASM code just lays out Duployan text directly
+OpenType (and over 100x faster than older Harfbuzz versions!). 
+
+This makes sense. The OT rules have to encode what is essentially a state
+machine configuration for laying out Duployan text, written in the machine code
+of the [OpenType CPU](https://simoncozens.github.io/the-fontfeatures-concept/).
+The WASM code just lays out Duployan text directly.
 
 This is one of the things I've
 enjoyed most about writing the Nastaliq shaper: you don't tell it *where* to
@@ -438,3 +441,4 @@ tightness and dot size as variable font axes. You can *redesign* the layout on
 the fly, and the shaping adjusts to the new parameters.
 
 It's an extremely powerful mechanism for enabling dynamic, complex typography.
+And it some cases, it might actually be the more performant one...
