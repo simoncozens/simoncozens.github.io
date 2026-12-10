@@ -21,7 +21,7 @@ milliseconds taken to shape various length buffers one thousand times, in OT
 versus WASM, and using the Harfbuzz (C) and Harfrust (Rust) shaping engines.
 
 
-<div style="position: relative; width: 40vw">
+<div style="position: relative">
 <canvas id="doNothingFontBefore"></canvas>
 </div>
 
@@ -158,7 +158,7 @@ WASM module and the memory allocation, and was reinitializing everything from
 scratch every single time a buffer was shaped. Harfbuzz cached it. So I made
 Harfrust cache it as well. Now look:
 
-<div style="position: relative; width: 40vw">
+<div style="position: relative">
 <canvas id="doNothingFontAfter"></canvas>
 </div>
 <script>
@@ -286,7 +286,7 @@ not exactly like-to-like, let's see how it compares in terms of shaping speed:
 </tr>
 </table>
 
-<div style="position: relative; width: 40vw">
+<div style="position: relative">
 <canvas id="nastaliqFont"></canvas>
 </div>
 <script>
@@ -396,7 +396,7 @@ to Rust and compiled it to WASM:
 </tr>
 </table>
 
-<div style="position: relative; width: 40vw">
+<div style="position: relative">
 <canvas id="duployanFont"></canvas>
 </div>
 <script>
