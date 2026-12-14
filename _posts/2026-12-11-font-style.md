@@ -12,8 +12,8 @@ Let me first tell you how *not* to measure it. The first thing I tried was to th
 
 There are two main, linked problems: the trivial one is that a large part of a font's stylistic distinguishing features (terminal angles, stroke contrast, ink traps, etc.) are *really really small*. At the kind of scales you feed to a neural network, these features are maybe four or five pixels across. That's not too much of a problem in itself - you can throw more memory it at and double the size of the image, so the features are at a scale that the CNN can see. But that doesn't address the bigger problem which is that *proportionally*, these style-bearing features are a tiny proportion of the outline's surface.
 
-![g-one.png]
-![g-two.png]
+![](g-one.png)
+![](g-two.png)
 
 > These two g's are 95% identical. All the stylistic detail is concentrated in 5% of the render.
 
